@@ -3,7 +3,7 @@
 | Flag Name        | Default           | Type | Meaning  |
 | ------------- |:-------------:| -----:| -----:|
 | chunkSize      | 1 | Integer | Groups the number of foreach loop iterations into one task and execute them in a single R session. Consider using the chunkSize option if each iteration in the loop executes very quickly.  |
-| retryCount | 3 |  Integer | The number of retries the task will perform. |
+| maxTaskRetryCount | 3 |  Integer | The number of retries the task will perform. |
 | enableCloudCombine | TRUE | Boolean | Enables the merge task to be performed  |
 | wait | TRUE      | Boolean | Set the job to a non-blocking state. This allows you to perform R tasks while waiting for your results to be complete. |
 | autoDeleteJob | TRUE | Boolean |   Deletes the job metadata and result after the foreach loop has been executed. |
